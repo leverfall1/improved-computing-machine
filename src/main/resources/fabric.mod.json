@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "killstreak",
+  "version": "${version}",
+  "name": "Killstreak",
+  "description": "Displays a customizable +1 KILL overlay with the victim's name, streak counter (3x STREAK), custom .wav sounds, and Mod Menu settings. by:leverfall_",
+  "authors": [
+    "leverfall_"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.killstreak.KillstreakClient"
+    ],
+    "modmenu": [
+      "com.killstreak.integration.ModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
